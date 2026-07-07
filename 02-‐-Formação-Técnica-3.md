@@ -1,4 +1,4 @@
-**Formação Técnica 03**
+**Formação Técnica 3**
 
 1º - Avaliação de proficiência em inglês ICA <br>
 2º - Treinamento Jet Training <br>
