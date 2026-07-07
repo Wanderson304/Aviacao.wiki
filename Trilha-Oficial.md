@@ -1,4 +1,4 @@
-**Formação Técnica**
+**Formação**
 
 Etapas: <br>
 
