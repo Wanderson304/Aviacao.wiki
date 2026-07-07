@@ -9,6 +9,7 @@ Etapas: <br>
 4º - Avaliação de proficiência em inglês ICA <br>
 5º - Treinamento Jet Training <br>
 6º - Treinamento Type Rating (Habilitação de Tipo A320) <br>
+
 [[Obs]]: Na etapa 6º esse treinamento pode ser oferecido pela empresa que contrata <br>
 
 **Outros**
