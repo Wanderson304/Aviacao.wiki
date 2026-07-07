@@ -1,4 +1,4 @@
-**Formação**
+**Trilha**
 
 Etapas: <br>
 
