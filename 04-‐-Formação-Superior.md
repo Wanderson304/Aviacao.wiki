@@ -1,5 +1,7 @@
 **Formação Superior**
 
+[[Obs:]] Essa é uma formação em paralelo, mas não obrigatória <br>
+
 1 - [Graduação em Ciências Aeronáutica](https://grupoevolucao.com/curso/ciencias-aeronauticas/) <br>
 2 - [Pós-graduação em segurança de Voo](https://pos.unicuritiba.com.br/curso/seguranca-de-voo) <br>
 
