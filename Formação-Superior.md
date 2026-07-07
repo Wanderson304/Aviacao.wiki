@@ -1,7 +1,7 @@
 **Formação Superior**
 
 1 - [Graduação em Ciências Aeronáutica](https://grupoevolucao.com/curso/ciencias-aeronauticas/) <br>
-2 - [Pós em segurança de Voo]() <br>
+2 - [Pósgraduação em segurança de Voo](https://escolasuperiordoar.com.br/cursos/lato-sensu-em-seguranca-de-voo/) <br>
 
 **Escolas**
 
