@@ -1,4 +1,5 @@
 **Formação Técnica 2**
 
-1º - Licença piloto comercial avião (PCA) <br>
-2º - Licença habilitação de voo por instrumentos (IFR)
+1º - Licença teórica de Piloto de Linha Aérea (PLA)
+2º - Licença piloto comercial avião (PCA) <br>
+3º - Licença habilitação de voo por instrumentos (IFR)
