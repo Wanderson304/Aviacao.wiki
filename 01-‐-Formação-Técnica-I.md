@@ -7,7 +7,7 @@
 2º - Licenças piloto privado de avião (PPA) <br>
 - [Anotações]() <br>
 - Prova Teórica <br>
-- Horas de voo
+- Horas de voo - [[Faça o Curso na Voe Safe]] <br>
 
 [Piloto Privado - Teoria de Voo](https://www.youtube.com/playlist?list=PLcTuMeo80DuqWTGhUxF1qWKpR_5ELXiKW) <br>
 [Teoria de Voo | Curso de Piloto Privado](https://www.youtube.com/watch?v=GwClOzJsVfU) <br>
