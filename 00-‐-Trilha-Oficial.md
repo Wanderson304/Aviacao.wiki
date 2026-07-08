@@ -2,7 +2,6 @@
 
 Etapas: <br>
 
-00 - Certificado Médico Aeronáutico (CMA) de 2ª Classe <br>
 00 - Certificado Médico Aeronáutico (CMA) de 1ª Classe <br>
 1º - Licenças piloto privado (PP) <br>
 2º - Licença piloto comercial aviação (PCA) <br>
