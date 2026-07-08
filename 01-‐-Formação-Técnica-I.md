@@ -14,10 +14,10 @@
 [CURSO INTENSIVO DE PILOTO PRIVADO](https://www.youtube.com/playlist?list=PLwZBwBN924KdXaAuy3T59ccK-QkZYnS2P) <br>
 
 [FORÇAS ATUANTES NO AVIÃO - TEORIA DE VOO PPA](https://www.youtube.com/watch?v=5VTMFjKfiBc&list=PLcAHb-_dUGETVFyIBtMfdxUK2-8Acj0Zi) <br>
-[Conhecimentos Técnicos (CTE)]() <br>
-[Meteorologia (MET)]() <br>
-[Navegação (NAV)]() <br>
-[Regulamentos (REG)]() <br>
+[Conhecimentos Técnicos de Aeronaves(CTE)](https://www.youtube.com/watch?v=4ldpVku9aNY&list=PLcTuMeo80Duq5OE-BCdGAEP0ddaH061Zp) <br>
+[Meteorologia (MET)](https://www.youtube.com/watch?v=ilrw6-bU5JE&list=PLcTuMeo80DuoBpDeAmvKRLcHnR27xT642) <br>
+[Navegação (NAV)](https://www.youtube.com/watch?v=2wdtPjZi47Q&list=PLcTuMeo80Dur-d7YAfy0kIHyQ4rkBuRLN) <br>
+[Regulamentos (REG)](https://www.youtube.com/watch?v=A86NH4pPX9U&list=PLcTuMeo80DupvoAJRIXy_QNWqhkOl6bSx) <br>
 [Curso Teórico Piloto privado de Avião](https://www.ej.com.br/cursos-para-piloto/ead-piloto-privado) - Preparatório Anac<br>
 
 
