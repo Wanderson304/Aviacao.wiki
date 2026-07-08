@@ -1,6 +1,6 @@
 **Formação Técnica 2**
 
-1º - Licença piloto comercial avião (PCA) <br>
+1º - Licença piloto comercial de avião (PCA) <br>
 2° - Habilitação para voo multmotor (MLTE) <br>
 
 3° - Treinamento Jet Training <br>
