@@ -9,6 +9,9 @@
 - Prova Teórica <br>
 - Horas de voo
 
+[Piloto Privado - Teoria de Voo](https://www.youtube.com/playlist?list=PLcTuMeo80DuqWTGhUxF1qWKpR_5ELXiKW) <br>
+[Teoria de Voo | Curso de Piloto Privado](https://www.youtube.com/watch?v=GwClOzJsVfU) <br>
+
 3º - Licença habilitação de voo por instrumentos (IFR) <br>
 - [Anotações]() <br>
 - Prova Teórica <br>
