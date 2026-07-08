@@ -12,7 +12,7 @@ Etapas: <br>
 
 7° - Licença para voo multmotor (MLTE) <br>
 8º - Treinamento Jet Training <br>
-9º - Treinamento Type Rating (Habilitação de Tipo A320) <br>
+9º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Em Observação]] <br>
 10º - Visto americano B1/B2 <br>
 
 [[Obs]]: Na etapa 8º esse treinamento pode ser oferecido pela empresa que contrata ou você pode realizar de forma avulsa <br>
