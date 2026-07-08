@@ -12,3 +12,7 @@
 
 [????]() <br>
 [????]() <br>
+
+**Sites e Blogs**
+
+[UltraSim](https://www.youtube.com/@Ultrasimbr) - Conteúdo sobre simuladores <br>
