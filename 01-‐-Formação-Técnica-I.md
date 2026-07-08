@@ -5,12 +5,12 @@
 - Preparação física <br>
 
 2º - Licenças piloto privado de avião (PPA) <br>
-[Anotações]() <br>
+- [Anotações]() <br>
 - Prova Teórica <br>
 - Horas de voo
 
 3º - Licença habilitação de voo por instrumentos (IFR) <br>
-[Anotações]() <br>
+- [Anotações]() <br>
 - Prova Teórica <br>
 - Horas de voo
 
