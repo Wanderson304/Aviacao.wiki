@@ -3,7 +3,7 @@
 Etapas: <br>
 
 00 - Certificado Médico Aeronáutico (CMA) de 1ª Classe <br>
-1º - Licenças piloto privado (PP) <br>
+1º - Licenças piloto privado (PPA) <br>
 2º - Licença piloto comercial aviação (PCA) <br>
 
 4º - Licença habilitação de voo por instrumentos (IFR) <br>
