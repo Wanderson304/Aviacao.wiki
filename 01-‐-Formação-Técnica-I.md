@@ -11,6 +11,8 @@
 
 [Piloto Privado - Teoria de Voo](https://www.youtube.com/playlist?list=PLcTuMeo80DuqWTGhUxF1qWKpR_5ELXiKW) <br>
 [Teoria de Voo | Curso de Piloto Privado](https://www.youtube.com/watch?v=GwClOzJsVfU) <br>
+[CURSO INTENSIVO DE PILOTO PRIVADO](https://www.youtube.com/playlist?list=PLwZBwBN924KdXaAuy3T59ccK-QkZYnS2P) <br>
+[]() <br>
 
 [Simulado 01]() <br>
 [Simulado 02]() <br>
