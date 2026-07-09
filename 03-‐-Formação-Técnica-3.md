@@ -1,8 +1,7 @@
 **Formação Técnica 3**
 
-1° - Avaliação de proficiência em inglês ICA <br>
-2º - Visto americano B1/B2 <br>
-3º - Treinamento Type Rating (Habilitação de Tipo A320) - Em observação <br>
+1º - Visto americano B1/B2 <br>
+2º - Avaliação de proficiência em inglês ICA <br>
 
-[[Obs:]] Na 3º etapa você deve pagar fazer o curso em simuladores homologados <br>
-porém algumas empresas dão esse treinamento quando contratam você.
+3º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Muito avançado]] <br>
+4º - Licença teórica de Piloto de Linha Aérea (PLA) - [[Muito avançado]] <br>
