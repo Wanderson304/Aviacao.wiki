@@ -10,6 +10,8 @@ Etapas: <br>
 4º - Treinamento Jet Training <br>
 5º - Licença piloto comercial aviação (PCA) <br>
 
+[[Obs:]] Até aqui você já pode buscar vagas de copiloto de avião comercial<br>
+
 6º - Licença teórica de Piloto de Linha Aérea (PLA) <br>
 7º - Avaliação de proficiência em inglês ICA <br>
 8º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Em Observação]] <br>
