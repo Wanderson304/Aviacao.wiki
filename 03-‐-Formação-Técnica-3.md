@@ -3,5 +3,6 @@
 1º - Visto americano B1/B2 <br>
 2º - Avaliação de proficiência em inglês ICA <br>
 
-3º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Muito avançado]] <br>
-4º - Licença teórica de Piloto de Linha Aérea (PLA) - [[Muito avançado]] <br>
+[Obs:](https://github.com/Wanderson304/Aviacao/wiki/Obs%3A) Até aqui você já pode buscar vagas de copiloto de avião comercial
+
+
