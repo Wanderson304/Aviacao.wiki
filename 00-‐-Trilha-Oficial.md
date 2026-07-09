@@ -9,14 +9,14 @@ Etapas: <br>
 3º - Licença piloto comercial aviação (PCA) <br>
 4º - [Licença habilitação de voo por instrumentos (IFR)](https://github.com/Wanderson304/Aviacao/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-I) <br>
 
-5º - Visto americano B1/B2 <br>
-6º - Avaliação de proficiência em inglês ICA <br>
+5º - Treinamento Jet Training - (Diferencial para conseguir emprego) <br>
+6º - Visto americano B1/B2 <br>
+7º - Avaliação de proficiência em inglês ICA <br>
 
 [[Obs:]] Até aqui você já pode buscar vagas de copiloto de avião comercial<br>
 
-7º - Treinamento Jet Training - (Diferencial para conseguir emprego) <br>
-8º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Muito avançado]] <br>
-9º - Licença teórica de Piloto de Linha Aérea (PLA) - [[Muito avançado]] <br>
+9º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Muito avançado]] <br>
+10º - Licença teórica de Piloto de Linha Aérea (PLA) - [[Muito avançado]] <br>
 
 **Outros**
 
