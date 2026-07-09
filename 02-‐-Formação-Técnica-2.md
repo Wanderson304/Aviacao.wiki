@@ -4,4 +4,6 @@
 2° - Licença habilitação de voo por instrumentos (IFR) <br>
 3° - Treinamento Jet Training <br>
 
+[[Obs:]] O 3º é um diferencial para conseguir emprego <br>
+
 
