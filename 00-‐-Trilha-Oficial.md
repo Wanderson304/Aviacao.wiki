@@ -6,11 +6,11 @@ Etapas: <br>
 1º - [Licenças piloto privado (PPA)](https://github.com/Wanderson304/Aviacao/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-I) <br>
 2º - [Licença habilitação de voo por instrumentos (IFR)](https://github.com/Wanderson304/Aviacao/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-I) <br>
 
+7° - Licença para voo multmotor (MLTE) <br>
 3º - Licença piloto comercial aviação (PCA) <br>
 5º - Licença teórica de Piloto de Linha Aérea (PLA) <br>
-6º - Avaliação de proficiência em inglês ICA <br>
 
-7° - Licença para voo multmotor (MLTE) <br>
+6º - Avaliação de proficiência em inglês ICA <br>
 8º - Treinamento Jet Training <br>
 9º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Em Observação]] <br>
 10º - Visto americano B1/B2 <br>
