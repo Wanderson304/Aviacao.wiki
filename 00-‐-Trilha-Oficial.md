@@ -18,10 +18,6 @@ Etapas: <br>
 8º - Treinamento Type Rating (Habilitação de Tipo A320) - [[Muito avançado]] <br>
 9º - Licença teórica de Piloto de Linha Aérea (PLA) - [[Muito avançado]] <br>
 
-
-[[Obs]]: Na etapa 8º esse treinamento pode ser oferecido pela empresa que contrata ou você pode <br> 
-realizar de forma avulsa <br>
-
 **Outros**
 
 [Curso Jet Training é ideal para pilotos de avião](https://www.ej.com.br/cursos-para-piloto/curso-jet-training) <br>
