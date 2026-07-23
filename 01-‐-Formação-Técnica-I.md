@@ -27,9 +27,4 @@
 
 Siga para prova da ANAC...
 
-3º - Licença para voo multmotor (MLTE) <br>
-- [Anotações]() <br>
-- Prova Teórica <br>
-- Horas de voo
-
-[[Obs:]] Fazer na escola Voe Safe
+3º - Licença piloto comercial de avião (PCA) <br>
