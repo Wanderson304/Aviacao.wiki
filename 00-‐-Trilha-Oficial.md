@@ -4,9 +4,9 @@ Etapas: <br>
 
 00 - [Certificado Médico Aeronáutico (CMA) de 1ª Classe](https://github.com/Wanderson304/Aviacao/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-I) <br>
 1º - [Licenças piloto privado (PPA)](https://github.com/Wanderson304/Aviacao/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-I) <br>
-2° - Licença para voo multmotor (MLTE) <br>
 
-3º - Licença piloto comercial aviação (PCA) <br>
+2º - Licença piloto comercial aviação (PCA) <br>
+3° - Licença para voo multmotor (MLTE) <br>
 4º - [Licença habilitação de voo por instrumentos (IFR)](https://github.com/Wanderson304/Aviacao/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-I) <br>
 
 5º - Treinamento Jet Training - (Diferencial para conseguir emprego) <br>
