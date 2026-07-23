@@ -6,5 +6,5 @@
 
 [[Obs:]] Até aqui você já pode buscar vagas de copiloto de avião comercial <br>
 
-[[Obs:]] O 1º é um diferencial para conseguir emprego. As empresas pagam esse treinamento quando <br> elas contratam o piloto, porém se você já ter experiência, suas chances aumentam <br>
+[[Obs:]] O 1º é um diferencial para conseguir emprego. As empresas pagam esse treinamento quando <br> elas contratam o piloto, porém se você já ter experiência/feito, suas chances aumentam <br>
 
