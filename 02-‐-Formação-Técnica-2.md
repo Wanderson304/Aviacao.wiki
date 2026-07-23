@@ -11,4 +11,4 @@
 
 [[Obs:]] Dominar essa habilidade <br>
 
-[PROXÍMO](https://github.com/Wanderson304/Aviacao/wiki/03-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-3) <br>
+[PRóXIMO](https://github.com/Wanderson304/Aviacao/wiki/03-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-3) <br>
