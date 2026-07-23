@@ -11,4 +11,9 @@
 
 [[Obs:]] Dominar essa habilidade <br>
 
+3º - Licença teórica de Piloto de Linha Aérea (PLA)  <br>
+
+[[Obs:]] dominar esse assunto <br>
+[[Obs:]] Não precisa de curso oficial, precisa no mínimo CMA de 1ª Classe <br>
+
 [PRÓXIMO](https://github.com/Wanderson304/Aviacao/wiki/03-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-3) <br>
