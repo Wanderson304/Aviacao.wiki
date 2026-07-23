@@ -7,3 +7,4 @@
 
 [Rodrigo Lewandowski](https://www.youtube.com/@ifr-na-pratica/featured) - Dicas e orientações sobre IFR<br>
 [Piloto Brasil](https://pilotobrasil.com.br/home) - Site de Simulados <br>
+[MF Sim](https://www.mfsim.com.br/produtos) - Simuladores físicos <br>
