@@ -1,8 +1,8 @@
 **Aeronaves**
 
-[Cessna 152]() <br>
-[Airbus A320]() <br>
-[Embraer Phenom 300]() <br>
+[Cessna 152]() - Treinamento inicial e base <br>
+[Airbus A320]() - Usado na aviação comercial <br>
+[Embraer Phenom 300]() - Usado na aviação Executiva e TAX aéreo <br>
 
 **Cessna 152**
 
@@ -19,3 +19,8 @@
 **Sites e Blogs**
 
 [UltraSim](https://www.youtube.com/@Ultrasimbr) - Conteúdo sobre simuladores <br>
+
+**Embraer Phenom 300**
+
+[????]() <br>
+[????]() <br>
