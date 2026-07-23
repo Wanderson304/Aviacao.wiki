@@ -29,4 +29,4 @@ Siga para prova da ANAC...
 
 3º - Licença piloto comercial de avião (PCA) <br>
 
-[PROXÍMO >>](https://github.com/Wanderson304/Aviacao/wiki/02-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-2) <br>
+[PRÓXMO >>](https://github.com/Wanderson304/Aviacao/wiki/02-%E2%80%90-Forma%C3%A7%C3%A3o-T%C3%A9cnica-2) <br>
